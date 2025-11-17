@@ -1,0 +1,11 @@
+[project]
+name = "drone-delivery"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.P2P]
+path = "contracts/P2P.clar"
+depends_on = []
